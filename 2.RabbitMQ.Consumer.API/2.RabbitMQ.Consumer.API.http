@@ -1,0 +1,6 @@
+@_2.RabbitMQ.Consumer.API_HostAddress = http://localhost:5192
+
+GET {{_2.RabbitMQ.Consumer.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
